@@ -3,16 +3,17 @@ This is a project that I made to simulate and observe wildlife in my computer. M
 
 ## How to run it?
 First clone the repo:
-'''bash
+
+```bash
 git clone https://github.com/KeremOzkan454/eco-sim.git
-'''
+```
 
 Go to the direcotry:
-'''bash
+```bash
 cd eco-sim/
-'''
+```
 
 Then run make:
-'''bash
+```bash
 make build
-'''
+```
